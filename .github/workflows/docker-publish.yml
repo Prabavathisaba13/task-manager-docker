@@ -26,4 +26,4 @@ jobs:
           context: .
           file: ./dockerfile
           push: true
-          tags: prabavathi12345/task-manager:v1
+          tags: prabavathi12345/task-manager:v2
